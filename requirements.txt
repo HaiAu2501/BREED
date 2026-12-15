@@ -1,0 +1,15 @@
+# CPU environment used for BREED and for the official scoring (Python 3.11)
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.17.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.2.0
+joblib==1.6.0
+sdmetrics==0.18.0
+imbalanced-learn==0.14.2
+torch==2.15.0
+setuptools<81
+matplotlib
+huggingface_hub
+# alpha-precision / beta-recall need synthcity in a separate environment (opacus<1.5.3)

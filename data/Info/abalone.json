@@ -1,0 +1,36 @@
+{
+    "name": "abalone",
+    "task_type": "regression",
+    "header": "infer",
+    "column_names": [
+        "Sex",
+        "Length",
+        "Diameter",
+        "Height",
+        "Whole_weight",
+        "Shucked_weight",
+        "Viscera_weight",
+        "Shell_weight",
+        "Rings"
+    ],
+    "num_col_idx": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "cat_col_idx": [
+        0
+    ],
+    "target_col_idx": [
+        8
+    ],
+    "file_type": "csv",
+    "raw_data_path": "data/abalone/abalone.data",
+    "data_path": "data/abalone/abalone.csv",
+    "val_path": null,
+    "test_path": null
+}

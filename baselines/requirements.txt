@@ -1,0 +1,22 @@
+# One environment (Python 3.10) for every baseline, the shared eval/ and scoring.
+# Install torch for your CUDA first, then this file, then cirkit (TabPC):
+#   pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements.txt
+#   pip install --no-deps "libcirkit @ git+https://github.com/dylanponsford/cirkit@cc02ed2"   # GPL-3.0; its metadata asks numpy>=2
+# scikit-learn 1.3 accepts both OneHotEncoder(sparse=...) and sparse_output=... used by eval/.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.12.0
+scikit-learn==1.3.2
+imbalanced-learn==0.11.0   # SMOTE
+einops                     # cirkit
+graphviz                   # cirkit (imported, not used)
+xgboost==2.1.4             # eval/
+sdmetrics==0.18.0          # eval/
+prdc                       # eval/
+plotly<6                   # eval/visualize_density.py
+tqdm
+pillow                     # eval/visualize_density.py, imported by scoring
+xlrd                       # data/ (Default is an .xls)
+openpyxl
+python-calamine

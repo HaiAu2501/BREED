@@ -1,0 +1,51 @@
+{
+    "name": "drybean",
+    "task_type": "multiclass",
+    "header": "infer",
+    "column_names": [
+        "Area",
+        "Perimeter",
+        "MajorAxisLength",
+        "MinorAxisLength",
+        "AspectRation",
+        "Eccentricity",
+        "ConvexArea",
+        "EquivDiameter",
+        "Extent",
+        "Solidity",
+        "roundness",
+        "Compactness",
+        "ShapeFactor1",
+        "ShapeFactor2",
+        "ShapeFactor3",
+        "ShapeFactor4",
+        "Class"
+    ],
+    "num_col_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+    ],
+    "cat_col_idx": [],
+    "target_col_idx": [
+        16
+    ],
+    "file_type": "csv",
+    "raw_data_path": "data/drybean/DryBeanDataset/Dry_Bean_Dataset.arff",
+    "data_path": "data/drybean/drybean.csv",
+    "val_path": null,
+    "test_path": null
+}

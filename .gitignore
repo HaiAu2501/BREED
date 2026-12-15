@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.vscode/
+.idea/
+
+# outputs
+runs/
+results/
+synthetic/
+
+# downloaded and processed data (data/download.py, data/process.py)
+data/*/
+!data/Info/

@@ -1,0 +1,44 @@
+{
+    "name": "wine",
+    "task_type": "regression",
+    "header": "infer",
+    "column_names": [
+        "fixed_acidity",
+        "volatile_acidity",
+        "citric_acid",
+        "residual_sugar",
+        "chlorides",
+        "free_sulfur_dioxide",
+        "total_sulfur_dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol",
+        "type",
+        "quality"
+    ],
+    "num_col_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+    ],
+    "cat_col_idx": [
+        11
+    ],
+    "target_col_idx": [
+        12
+    ],
+    "file_type": "csv",
+    "raw_data_path": "data/wine/winequality-red.csv",
+    "data_path": "data/wine/wine.csv",
+    "val_path": null,
+    "test_path": null
+}
