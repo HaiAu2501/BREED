@@ -1,4 +1,9 @@
-# BREED
+# Evolution Strategies in Place of Diffusion Generate Tabular Data in CPU Seconds
+
+[![arXiv:2612.35702](https://img.shields.io/badge/arXiv-2612.35702-B31B1B?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35702)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)](#install)
+[![CPU only](https://img.shields.io/badge/Hardware-CPU_only-00897B?style=flat)](#install)
+[![12 datasets](https://img.shields.io/badge/Datasets-12-7952B3?style=flat)](#data)
 
 Evolution strategies for tabular data generation on a CPU. All commands run from the repository root.
 
